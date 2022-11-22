@@ -8,3 +8,4 @@
 
 [BookFace User Stories](https://github.com/jrkong216/BookFace/wiki/BookFace-User-Stories)
 
+[BookFace API Documentation](https://github.com/jrkong216/BookFace/wiki/BookFace-API-Documentation)
