@@ -1,4 +1,6 @@
-# BookFace is a website inspired by FaceBook(Meta) where users can update their friends/family/public with any event/thought in their life.
+# BookFace Features List
+
+### Book Face is a website inspired by FaceBook(Meta) where users can update their friends/family/public with any event/thought in their life.
 
 ### User Authentication:
 New Account Creation, log in, logout, and guest/demo login
@@ -30,3 +32,6 @@ New Account Creation, log in, logout, and guest/demo login
 
 ### Bonus Feature (AWS Implementation): 
 * When submitting a post, logged in users can upload image files of approved file extensions.
+
+### Bonus Feature (Search Bar): 
+* Users can search for all profiles in the search bar based on their inputs
