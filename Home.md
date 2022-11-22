@@ -6,3 +6,5 @@
 
 [BookFace Feature Lists](https://github.com/jrkong216/BookFace/wiki/BookFace-Feature-List)
 
+[BookFace User Stories](https://github.com/jrkong216/BookFace/wiki/BookFace-User-Stories)
+
