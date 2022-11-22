@@ -13,8 +13,20 @@ New Account Creation, log in, logout, and guest/demo login
 * Users can edit the post to change the description/title
 * Users can delete their post
 
-### Feature 2 (Comments CRD): 
+### Feature 2 (Comments CRUD): 
 * Users can create a comment on a post
 * Read all comments for a post
 * Users can edit their own comment
 * Users can delete only their own comment
+
+### Future Feature 3 (Groups CRUD): 
+* Users can create a group which other Users can join
+* Read all groups
+* Users can edit their own group
+* Users can delete only their own group
+
+### Future Feature 4 (Likes CRUD): 
+* Users can like/unlike a post
+
+### Bonus Feature (AWS Implementation): 
+* When submitting a post, logged in users can upload image files of approved file extensions.
