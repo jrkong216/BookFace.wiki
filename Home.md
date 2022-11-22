@@ -6,6 +6,3 @@ Welcome to the BookFace wiki!
 
 [BookFace Feature Lists](https://github.com/jrkong216/BookFace/wiki/BookFace-Feature-List)
 
-[BookFace Home Page Live Site](https://authen-me-airbnb2.herokuapp.com/)
-
-[BookFace Redux State Shape](https://github.com/jrkong216/Airbnb2/wiki/Redux-State-Shape)
