@@ -1,4 +1,4 @@
-Welcome to the BookFace wiki!
+# Welcome to the BookFace wiki!
 
 [BookFace Wire Frames](https://github.com/jrkong216/BookFace/wiki/Wire-Frames)
 
